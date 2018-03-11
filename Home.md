@@ -1,5 +1,5 @@
 # Welcome to the minerva wiki!
-* 1- Download all required files:
+# 1. Download all required files:
 * MariaDB + HeidiSQL: Download
 * Compiled Project x64: Minerva.x64.zip
 * Compiled Project x86: Minerva.x86.zip
