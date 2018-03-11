@@ -1,6 +1,6 @@
 # Welcome to the minerva wiki!
 ## 1. Download all required files:
-* MariaDB + HeidiSQL: Download
+* MariaDB + HeidiSQL: [Download](https://mariadb.com/kb/en/library/heidisql/)
 * Compiled Project x64: Minerva.x64.zip
 * Compiled Project x86: Minerva.x86.zip
 * Client PT-BR: Download
